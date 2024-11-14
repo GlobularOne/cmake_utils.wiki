@@ -128,7 +128,7 @@ generate_library(mylib)
 
 Generates a shared library from automatically discovered sources. It does a list of things:
 
-* Find library-specific pubilc include directories and ensure it can be used.
+* Find library-specific public include directories and ensure it can be used.
 * Automatically find out SO version.
 * Discover source code files for the library.
 * Generate a shared library with the passed name, and a static library with a `_static` suffix (e.g `mylib_static`.)
@@ -147,7 +147,7 @@ generate_test(generate.c mylib_static)
 Generates a test case:
 
 * Creates a test target named basename of the source file with a `_test` suffix (e.g `generate_test`.)
-* Creates a binary named basenam of the source file with a suffix of `_test_binary` (e.g `generate_test_binary`.)
+* Creates a binary named basename of the source file with a suffix of `_test_binary` (e.g `generate_test_binary`.)
 * You can optionally pass a library name to it to link to, here it uses the static library built with `generate_library`.
 
 ```cmake
